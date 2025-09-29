@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Booda1233.github.io/esra", 
+  "homepage": "https://Booda1233.github.io/esra",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -12,16 +12,16 @@
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
-    "react-dom": "^19.1.1",
-    "react": "^19.1.1",
     "@google/genai": "^1.21.0",
-    "framer-motion": "^12.23.22"
+    "framer-motion": "^12.23.22",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
     "@vitejs/plugin-react": "^5.0.0",
+    "gh-pages": "^6.3.0",
     "typescript": "~5.8.2",
-    "vite": "^6.2.0",
-    "gh-pages": "^6.1.1"
+    "vite": "^6.2.0"
   }
 }
